@@ -23,6 +23,6 @@ Copy `dist/` to the `duraishanmugaraj.github.io` repo (or a `gh-pages` branch) t
 
 ## Deployment
 
-Push to `main`. GitHub Actions builds the Vite app and publishes `dist/` to the `gh-pages` branch, which GitHub Pages serves at https://duraishanmugaraj.github.io/
+Source lives on `main`. The built site is published to the `gh-pages` branch, which GitHub Pages serves at https://duraishanmugaraj.github.io/ A GitHub Actions workflow to automate this on push to `main` is prepared; once added under `.github/workflows/`, it builds and republishes automatically.
 
 Binary assets (`public/avatar.jpg`, resume PDF) are stored as `.b64` text and decoded in CI before build.
