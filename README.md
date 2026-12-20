@@ -1,22 +1,9 @@
 # Durai Shanmugaraj portfolio
 
-React + Vite + TypeScript. No UI framework; styles live in `src/index.css`.
+Live site: https://duraishanmugaraj.github.io/
 
-```bash
-npm install
-npm run dev       # http://localhost:5173
-npm run build     # static site in dist/
-npm run preview   # serve dist/ on http://localhost:4173
-```
+- Root: built static site served by GitHub Pages from `main`.
+- `portfolio/`: full Vite React TypeScript source from the uploaded zip. Binary assets are stored as `.b64` text and decoded by the deploy workflow.
+- `portfolio/deploy-workflow.yml`: GitHub Actions deploy workflow. Move it to `.github/workflows/deploy.yml` once the GitHub App/user grants workflow permission, then Pages can build from source automatically.
 
-## Editing content
-
-- All copy (roles, ledger metrics, stack, projects, certifications, awards, education) is in `src/data.ts`.
-- Logos are in `src/logos.tsx`. Tool logos come from `devicon` and `simple-icons`; Walmart, Citi, LTIMindtree, Dataproc, ADK and Panimalar marks are drawn inline.
-- The hero pipeline diagram is `src/PipelineHero.tsx`.
-- `public/avatar.jpg` and `public/R_Durai_Shanmugaraj_Resume.pdf` are served as-is. Replace the PDF to update the download.
-
-## Deploying
-
-`vite.config.ts` uses `base: './'`, so `dist/` works from any path, including a GitHub Pages project page.
-Copy `dist/` to the `duraishanmugaraj.github.io` repo (or a `gh-pages` branch) to publish.
+Build locally: decode the two `.b64` files in `portfolio/public/`, then `npm ci && npm run build` inside `portfolio/`.
