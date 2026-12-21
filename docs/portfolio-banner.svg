@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="960" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Durai Shanmugaraj | Data Engineering Portfolio</title>
+  <desc id="desc">A dark navy banner with three connected stages: ingest, transform, and serve.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#103a43"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#9ee8da" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="254" rx="23" fill="url(#background)" stroke="#356770" stroke-width="2"/>
+  <path d="M660 15H923Q945 15 945 37V219Q945 241 923 241H543Z" fill="url(#grid)"/>
+  <path d="M48 62h24" stroke="#72e4cb" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="84" y="67" fill="#a7e8db" font-size="15" font-weight="700" letter-spacing="2">DATA ENGINEERING</text>
+    <text x="48" y="132" fill="#f1f8f7" font-size="43" font-weight="700">Durai Shanmugaraj</text>
+    <text x="50" y="174" fill="#b6ced1" font-size="22">Selected work &amp; projects</text>
+  </g>
+  <g fill="none" stroke="#72e4cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M639 115h61m-6-6 6 6-6 6m65-6h61m-6-6 6 6-6 6"/>
+    <rect x="585" y="88" width="54" height="54" rx="12" fill="#132e39"/>
+    <rect x="705" y="88" width="54" height="54" rx="12" fill="#132e39"/>
+    <rect x="825" y="88" width="54" height="54" rx="12" fill="#132e39"/>
+    <path d="M612 101v20m-6-6 6 6 6-6m-17 6v7h22v-7"/>
+    <path d="m719 110 13-7 13 7-13 7zm0 7 13 7 13-7m-26 7 13 7 13-7"/>
+    <path d="M841 126h22m-19-4v-7m8 7v-18m8 18v-13"/>
+  </g>
+  <g fill="#d6efeb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <text x="612" y="169">Ingest</text>
+    <text x="732" y="169">Transform</text>
+    <text x="852" y="169">Serve</text>
+  </g>
+</svg>
